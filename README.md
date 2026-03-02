@@ -1,4 +1,10 @@
 # letmeuploadlargefiles
+
+Install Modrinth (https://modrinth.com/app)
+Download the modpack (https://github.com/nickbestlovesfoxes/letmeuploadlargefiles/releases/download/letmeuploadlargefiles2/Nicks.Super.Fun.Modpack.2.0.mrpack)
+Give the file to Modrinth **(Click add instance, then from file)**
+The modpack includes the server IP and shaders.
+
 Screen shots of modpack
 
 
